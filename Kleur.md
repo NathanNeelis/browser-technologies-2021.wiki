@@ -103,7 +103,9 @@ Hieronder weer het voorbeeld van het formulier van mijn portfolio website, maar 
   
 ![kleurblindheid](https://user-images.githubusercontent.com/55492381/110791132-23985300-8272-11eb-88cc-eab48e808a3d.gif)  
   
-Deze opties kan je ook zelf in je MacBook aanpassen, zodat het niet alleen op de website veranderd maar over alles. Dit kan je doen in het accessibility tab over beeldschermen.
+Deze opties kan je ook zelf in je MacBook aanpassen, zodat het niet alleen op de website veranderd maar over alles. Dit kan je doen in het accessibility tab over beeldschermen.  
+  
+<img width="449" alt="Schermafbeelding 2021-03-11 om 13 52 02" src="https://user-images.githubusercontent.com/55492381/110797134-0dda5c00-8279-11eb-94ab-abe4a6227f78.png"> <img width="449" alt="Schermafbeelding 2021-03-11 om 13 31 06" src="https://user-images.githubusercontent.com/55492381/110797236-2a769400-8279-11eb-89fe-14fbb46c7d6c.png">  
   
 
 ## High contrast mode
