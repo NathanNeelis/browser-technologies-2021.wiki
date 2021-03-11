@@ -9,12 +9,17 @@ Local storage is een file waarin je kleine hoeveelheden data kan opslaan per geb
 Deze data blijft bestaan wanneer je de pagina afsluit of refreshed.  
 
 ### Waarvoor kan je dit gebruiken?
-Je kan dit bijvoorbeeld gebruiken om data uit een formulier op te slaan dat de gebruiker invult.
-In mijn portfolio website sla ik de naam en email op van degene die mij een bericht stuurt. 
-Zo, als hij volgende keer op de website komt, staan deze gegevens alvast vooraf ingevuld. 
+Je kan dit bijvoorbeeld gebruiken om data uit een formulier op te slaan dat de gebruiker invult.  
+In mijn portfolio website sla ik de naam en email op van degene die mij een bericht stuurt.   
+Zo, als hij volgende keer op de website komt, staan deze gegevens alvast vooraf ingevuld.    
+  
+<img width="1420" alt="Schermafbeelding 2021-03-11 om 14 34 27" src="https://user-images.githubusercontent.com/55492381/110795223-e4b8cc00-8276-11eb-8b7d-fc543900a8eb.png">  
+
 
 ### Kan je de local storage uitzetten?
 Ja dat kan! Bijvoorbeeld in Chrome kan je dit uit te zetten door in je privacy instellingen alle cookies te blokkeren. Deze instelling houdt ook in dat je local storage disabled wordt.
+
+<img width="400" alt="Schermafbeelding 2021-03-11 om 14 36 25" src="https://user-images.githubusercontent.com/55492381/110795469-2ba6c180-8277-11eb-8434-fe312b31ffbf.png">
 
 ### Wat houdt dit in voor websites die dit wel gebruiken?
 Ik ben dit eens gaan testen in mijn portfolio website.  
