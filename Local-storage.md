@@ -14,6 +14,10 @@ In mijn portfolio website sla ik de naam en email op van degene die mij een beri
 Zo, als hij volgende keer op de website komt, staan deze gegevens alvast vooraf ingevuld.    
   
 <img width="1420" alt="Schermafbeelding 2021-03-11 om 14 34 27" src="https://user-images.githubusercontent.com/55492381/110795223-e4b8cc00-8276-11eb-8b7d-fc543900a8eb.png">  
+  
+Youtube gebruikt de local storage bijvoorbeeld om je volume te onthouden.  
+Zie voorbeeld hieronder. 
+<img width="437" alt="Schermafbeelding 2021-03-11 om 15 25 47" src="https://user-images.githubusercontent.com/55492381/110802188-3e70c480-827e-11eb-9c2b-276597c46ab9.png">
 
 ### Ondersteuning
 Tegenwoordig wordt local storage overal wel ondersteund. In de afbeelding hieronder van caniuse.com zie je dat er enkele oude browsers zijn die dit niet ondersteunen. De trick zit hem meer in of mensen de localstorage hebben uitgezet of niet. Hieronder daar meer over.  
