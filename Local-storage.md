@@ -54,6 +54,6 @@ if(lsTest() === true){
 ```
 
 
-Bron: https://stackoverflow.com/questions/16427636/check-if-localstorage-is-available
-Bron: https://superuser.com/questions/298922/chrome-chromium-disable-html5-localstorage-and-databases-for-all-webpages-or
+Bron: https://stackoverflow.com/questions/16427636/check-if-localstorage-is-available  
+Bron: https://superuser.com/questions/298922/chrome-chromium-disable-html5-localstorage-and-databases-for-all-webpages-or  
 
