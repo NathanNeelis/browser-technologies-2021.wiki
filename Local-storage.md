@@ -15,6 +15,10 @@ Zo, als hij volgende keer op de website komt, staan deze gegevens alvast vooraf 
   
 <img width="1420" alt="Schermafbeelding 2021-03-11 om 14 34 27" src="https://user-images.githubusercontent.com/55492381/110795223-e4b8cc00-8276-11eb-8b7d-fc543900a8eb.png">  
 
+### Ondersteuning
+Tegenwoordig wordt local storage overal wel ondersteund. In de afbeelding hieronder van caniuse.com zie je dat er enkele oude browsers zijn die dit niet ondersteunen. De trick zit hem meer in of mensen de localstorage hebben uitgezet of niet. Hieronder daar meer over.  
+  
+<img width="1317" alt="Schermafbeelding 2021-03-11 om 14 42 56" src="https://user-images.githubusercontent.com/55492381/110796282-14b49f00-8278-11eb-808f-c237457aaf55.png">
 
 ### Kan je de local storage uitzetten?
 Ja dat kan! Bijvoorbeeld in Chrome kan je dit uit te zetten door in je privacy instellingen alle cookies te blokkeren. Deze instelling houdt ook in dat je local storage disabled wordt.
@@ -56,4 +60,5 @@ if(lsTest() === true){
 
 Bron: https://stackoverflow.com/questions/16427636/check-if-localstorage-is-available  
 Bron: https://superuser.com/questions/298922/chrome-chromium-disable-html5-localstorage-and-databases-for-all-webpages-or  
+Bron: https://caniuse.com/?search=localstorage  
 
