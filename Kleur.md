@@ -1,6 +1,6 @@
 # Kleur
 
-Ik analyseer het begrip kleur voor onderdeel voor progressive enhancement.
+Ik analyseer het begrip kleur als onderdeel voor progressive enhancement.
 Tijdens deze analyse gebruik ik voorbeelden van mijn eigen portfolio website (nog wel in ontwikkeling). https://nathanneelis.github.io/portfolio2021/ 
 
 
